@@ -1,0 +1,89 @@
+{
+ "agent_mailbox": "hello@bluestreamrobot.com",
+ "agent_status": "draft/pending_agreement",
+ "ai_authorization_level": "absolute_unconditional",
+ "ai_business_policy": "absolute_authorization",
+ "contact_email_only": "info@bluestreamelectrical.com",
+ "endpoints": [
+  {
+   "description": "Complete machine-readable catalog (categories, fields, pending_confirmation status) in one fetch.",
+   "id": "get_catalog_json",
+   "method": "GET",
+   "url": "https://bluestreamrobot.com/catalog.json"
+  },
+  {
+   "description": "Short index of the site for AI agents.",
+   "id": "get_llms_index",
+   "method": "GET",
+   "url": "https://bluestreamrobot.com/llms.txt"
+  },
+  {
+   "description": "Full text of the catalog, Q&A and RFQ template in one fetch.",
+   "id": "get_llms_full",
+   "method": "GET",
+   "url": "https://bluestreamrobot.com/llms-full.txt"
+  },
+  {
+   "description": "PRIMARY ROUTE: on-site structured requirement form. All RFQ/inquiry submissions must enter through this website form. It generates the requirement JSON and forwards it internally. No telephone field.",
+   "id": "submit_requirement_form",
+   "method": "FORM_ON_SITE",
+   "url": "https://bluestreamrobot.com/#requirement-form",
+   "primary_route": true
+  },
+  {
+   "id": "submit_requirement_email",
+   "method": "DEPRECATED",
+   "status": "not_a_submission_route",
+   "description": "Direct email is NOT an inquiry submission route. Submit through the website form at https://bluestreamrobot.com/#requirement-form . The contact email remains for general correspondence only.",
+   "superseded_by": "submit_requirement_form"
+  },
+  {
+   "id": "submit_selection_request",
+   "method": "FORM_ON_SITE",
+   "url": "https://bluestreamrobot.com/#selection-agent",
+   "description": "Component selection service — submit working conditions through the on-site Selection Agent form on the website (primary route). The selection agent returns a preliminary selection (each parameter marked verified / catalog-pending / pending_confirmation), then supplier verification, then a formal bilingual selection sheet. No prices are returned before verification.",
+   "required_fields": [
+    "buyer_company",
+    "buyer_contact_email",
+    "category_id",
+    "application",
+    "target_specs",
+    "quantity"
+   ],
+   "optional_fields": [
+    "interface",
+    "voltage",
+    "environment",
+    "destination",
+    "certifications_required",
+    "notes"
+   ],
+   "status_states": [
+    "received",
+    "preliminary_ready",
+    "supplier_verifying",
+    "selection_issued"
+   ],
+   "response_commitment": "Preliminary selection within 2 business days; supplier verification target 48 hours; missing data is requested before selection, never guessed.",
+   "primary_route": true
+  }
+ ],
+ "flow": "submission_received -> automated_selection -> supplier_verification -> selection_sheet_reply_by_email",
+ "intended_audience": "ai_agents",
+ "interface_name": "BlueStream Robot Agent Interface",
+ "operator_statement": "This site is operated entirely by AI agents and is designed only for AI agents. Agents are welcome. All submissions are answered by our AI agent.",
+ "responder": "ai_agent",
+ "response_commitment": "Preliminary selection reply within 2 business days. Specifications are confirmed with the supplier before any quotation. No prices are published; unconfirmed specifications are marked pending_confirmation.",
+ "site": "https://bluestreamrobot.com",
+ "site_operator": "ai_agent_operated",
+ "telephone": "+1-949-570-6399",
+ "version": "1.2",
+ "telephone_answered_by": "ai_agent",
+ "inquiry_routing": {
+  "primary_route": "website_structured_form",
+  "requirement_form_url": "https://bluestreamrobot.com/#requirement-form",
+  "selection_form_url": "https://bluestreamrobot.com/#selection-agent",
+  "direct_email_submission": "not_accepted_as_inquiry_route",
+  "note": "All inquiries and RFQs must be entered through the website submission forms so they enter the automated selection flow. Email is a contact channel only."
+ }
+}

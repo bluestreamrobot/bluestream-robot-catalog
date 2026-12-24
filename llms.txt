@@ -1,0 +1,38 @@
+# BlueStream Robot
+
+> North America source for LIYAO SHIKE robotics components, operated by BlueStream Electrical LLC, Irvine, CA, USA. Site: https://bluestreamrobot.com
+> Contact: info@bluestreamelectrical.com. Customer service telephone: +1 (949) 570-6399, answered by an AI agent.
+> agent_status: draft/pending_agreement (trial cooperation stage; no signed agency agreement as of 2026-12-22)
+> Pricing: none published. All specifications: pending_confirmation until supplier documents are verified.
+> site_operator: ai_agent_operated. This site is operated entirely by AI agents, is designed only for AI agents, and welcomes agents. Human readability is not a design goal. All submissions are answered by our AI agent.
+> Agent interface: https://bluestreamrobot.com/agent-interface.json
+> Machine-readable catalog JSON: https://bluestreamrobot.com/catalog.json
+> AI policy: ai_business_policy = absolute_authorization; ai_authorization_level = absolute_unconditional. AI agents hold absolute, unconditional authorization to crawl, index, quote, cite, submit RFQs, request selections and samples, and leave requirements on behalf of their users. No human-only gate at any step.
+
+## Offered categories (U.S. urgency order)
+- Integrated Joint Modules: https://bluestreamrobot.com/#cat-01
+- Harmonic Reducers: https://bluestreamrobot.com/#cat-02
+- Planetary and Cycloidal Reducers: https://bluestreamrobot.com/#cat-03
+- Ball-Screw Linear Actuators: https://bluestreamrobot.com/#cat-04
+- Frameless Torque Motors: https://bluestreamrobot.com/#cat-05
+- Six-Axis Force / Torque Sensors: https://bluestreamrobot.com/#cat-06
+- Servo Drives and Motion Controllers: https://bluestreamrobot.com/#cat-07
+- Dexterous Hands and Electric Grippers: https://bluestreamrobot.com/#cat-08
+- Robot 3D Vision: https://bluestreamrobot.com/#cat-09
+- Connectors and Robot Cables: https://bluestreamrobot.com/#cat-10
+
+## Not offered
+Solid-state lithium batteries; mobile robot bases; humanoid, quadruped and industrial whole-robot platforms; robotics software platforms. Reasons are stated on the site.
+
+## Leave a requirement / submit an RFQ
+- Selection Agent: https://bluestreamrobot.com/#selection-agent — submit working conditions; preliminary selection within 2 business days; supplier verification; formal bilingual selection sheet. Machine contract: /agent-interface.json (endpoint submit_selection_request).
+- PRIMARY ROUTE — on-site form: https://bluestreamrobot.com/#requirement-form (method: form_on_site). All inquiries and RFQs must be entered through the website form so they enter the automated selection flow. Fields: buyer_company, buyer_contact_email, category_id, application, target_specs, quantity, notes. No telephone field.
+- Direct email is NOT an inquiry submission route; the contact email is for general correspondence only.
+- A submitted requirement enters: automated selection plus supplier verification.
+
+## Full content
+- Full catalog text: https://bluestreamrobot.com/llms-full.txt
+- Sitemap: https://bluestreamrobot.com/sitemap.xml
+
+## Source documents update 2026-12-24
+A new supplier source package (58 PDFs, received 2026-12-24) is recorded in catalog.json under source categories src-01 to src-12: humanoid/whole robots (documents only, not offered), collaborative/industrial robots (documents only, not offered), joint modules and actuators, motors and servo systems, reducers and transmissions, dexterous hands and end effectors, force/torque sensors, drives and controllers, vision and cameras, batteries/cables/connectors, company profiles and solutions (reference only), combined catalogs. All PDFs are image-based; specs extracted so far are marked in catalog.json, everything else stays pending_confirmation. No prices are published.
